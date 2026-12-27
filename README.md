@@ -21,7 +21,7 @@ _Thanks to every friend who follows and supports!_
 
 本账号专门用来维护开源项目。如果你也对开源感兴趣，欢迎加入我的[电报频道](https://t.me/cnbigjackson)，一起交流。
 
-  <a href="https://www.bigjackson.top"><picture><source media="(max-width: 600px)" srcset="/assets/hero-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="/hero-dark.svg"><img src="/hero-light.svg" alt="BigJackson — 一个试图用AI做点东西的普通人 An ordinary person trying to build things with AI. BigJackson bigjackson.top" width="100%"></picture></a>
+  <a href="https://www.bigjackson.top"><picture><source media="(max-width: 600px)" srcset="https://github.com/tud8951/tud8951/blob/main/hero-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/tud8951/tud8951/blob/main/hero-dark.svg"><img src="https://github.com/tud8951/tud8951/blob/main/hero-light.svg" alt="BigJackson — 一个试图用AI做点东西的普通人 An ordinary person trying to build things with AI. BigJackson bigjackson.top" width="100%"></picture></a>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&width=435&lines=Welcome+to+my+GitHub!)](https://git.io/typing-svg)
 
