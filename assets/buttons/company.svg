@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48" role="img" aria-labelledby="title">
+  <title id="title">公司主页</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9B5DE5" />
+      <stop offset="100%" stop-color="#F15BB5" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="178" height="46" rx="14" fill="url(#background)" />
+  <path d="m19 22 11-9 11 9v12H19zM26 34v-8h8v8" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" />
+  <text x="49" y="30" fill="#fff" font-family="Arial, sans-serif" font-size="15" font-weight="600">公司主页</text>
+  <path d="M143 24h18m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
